@@ -6,6 +6,22 @@
 // - Image URL: 'https://example.com/icon.png' or '/path/to/icon.png'
 export const NAVIGATION_GROUPS = [
     {
+        title: '工作',
+        icon: 'icon-self-gongzuo',
+        items: [
+            { href: 'https://workstation.nas.yq59.top:31000', icon: 'icon-self-XXGL_HZXXB', text: '笔记台' },
+            { href: 'https://www.xiaohongshu.com/', icon: 'icon-self-xiaohongshu', text: '小红书' },
+            { href: 'https://ark.xiaohongshu.com/app-system/home', icon: 'https://fe-platform.xhscdn.com/platform/104101l031gld7c1b3o067m6e4lrrpno0074v4c7ee3ga8', text: '千帆' },
+            { href: 'https://www.1688.com/', icon: 'icon-gouwuche', text: '1688' },
+            { href: 'https://v2-xhs-od.chengji-inc.com/order/home/index', icon: 'icon-self-miaoshoulogo', text: '妙手订单' },
+            // { href: 'https://xhs.nas.yq59.top:31000', icon: 'icon-self-xhs', text: 'XHS运营' },
+            // { href: 'https://xhs-goods-copy.nas.yq59.top:31000', icon: 'icon-self-RectangleCopy33', text: 'goods-copy' },
+            // { href: 'https://xhs-product-selection.nas.yq59.top:31000', icon: 'icon-self-xuanpinzhongxin', text: 'XHS选品' },
+            // { href: 'https://code.nas.yq59.top:31000/', icon: 'icon-self-vscode', text: 'Code' },
+            // { href: 'https://claw.nas.yq59.top:31000', icon: 'icon-self-claw', text: '龙虾' }
+        ]
+    },
+    {
         title: '热门常用',
         icon: 'icon-remen',
         items: [
@@ -18,22 +34,6 @@ export const NAVIGATION_GROUPS = [
             // { href: 'https://www.siriser.com/siriser/workbench', icon: 'icon-self-AIxunlian', text: '晓天' },
             { href: 'https://docs.qq.com/desktop/', icon: 'icon-self-tengxunwendang', text: '腾讯文档' },
             { href: 'https://www.bilibili.com/', icon: 'icon-bili', text: 'bilibili' }
-        ]
-    },
-    {
-        title: '工作',
-        icon: 'icon-self-gongzuo',
-        items: [
-            { href: 'https://workstation.nas.yq59.top:31000', icon: 'icon-self-XXGL_HZXXB', text: '笔记台' },
-            { href: 'https://www.xiaohongshu.com/', icon: 'icon-self-xiaohongshu', text: '小红书' },
-            { href: 'https://ark.xiaohongshu.com/app-system/home', icon: 'icon-self-xhs', text: '千帆' },
-            { href: 'https://www.1688.com/', icon: 'icon-gouwuche', text: '1688' },
-            { href: 'https://v2-xhs-od.chengji-inc.com/order/home/index', icon: 'icon-self-xhs', text: '妙手订单' },
-            // { href: 'https://xhs.nas.yq59.top:31000', icon: 'icon-self-xhs', text: 'XHS运营' },
-            // { href: 'https://xhs-goods-copy.nas.yq59.top:31000', icon: 'icon-self-RectangleCopy33', text: 'goods-copy' },
-            // { href: 'https://xhs-product-selection.nas.yq59.top:31000', icon: 'icon-self-xuanpinzhongxin', text: 'XHS选品' },
-            // { href: 'https://code.nas.yq59.top:31000/', icon: 'icon-self-vscode', text: 'Code' },
-            // { href: 'https://claw.nas.yq59.top:31000', icon: 'icon-self-claw', text: '龙虾' }
         ]
     },
     {

@@ -9,8 +9,9 @@
 
 ## 图标
 - `icon` 字段支持 SVG sprite 引用（`icon-xxx`，`xlink:href="#icon-xxx"`）或图片 URL（http/https/绝对路径）。
-- sprite 由 `navigation/index.html` 加载的外部 iconfont 提供：`https://at.alicdn.com/t/font_1230786_ewprpwrczvj.js` + `https://at.alicdn.com/t/c/font_4380032_ixasqecb4es.js`。可用 `icon-*` 名以运行时加载的 sprite 为准；本环境可下载该 JS 离线核对符号 id。
-- 已实测存在：`icon-bili`（bilibili）、`icon-gouwuche`、`icon-self-xhs`、`icon-self-xiaohongshu`、`icon-self-XXGL_HZXXB`、`icon-self-openchamber-logo-light`、`icon-self-a-daimakaifadiannao`、`icon-self-weixinwenjian`、`icon-self-iCloudyunpan` 等。千帆/1688/妙手无独立图标，复用小红书系图标或 `icon-gouwuche`。bilibili 图标名是 `icon-bili`（无 `icon-bilibili`）。
+- sprite 由 `navigation/index.html` 加载的外部 iconfont 提供：`https://at.alicdn.com/t/font_1230786_ewprpwrczvj.js` + `https://at.alicdn.com/t/c/font_4380032_ya9rp5m19fb.js`。可用 `icon-*` 名以运行时加载的 sprite 为准；本环境可下载该 JS 离线核对符号 id。
+- 已实测存在：`icon-bili`（bilibili）、`icon-gouwuche`、`icon-self-xhs`、`icon-self-xiaohongshu`、`icon-self-XXGL_HZXXB`、`icon-self-openchamber-logo-light`、`icon-self-a-daimakaifadiannao`、`icon-self-weixinwenjian`、`icon-self-iCloudyunpan`、`icon-self-miaoshoulogo`（妙手，font_4380032_ya9rp5m19fb）等。1688 用 `icon-gouwuche`。bilibili 图标名是 `icon-bili`（无 `icon-bilibili`）。
+- 千帆用图片 URL 图标（`https://fe-platform.xhscdn.com/platform/104101l031gld7c1b3o067m6e4lrrpno0074v4c7ee3ga8`，image/png，已实测 200 且加载成功）。
 - 已知预存问题：`https://lixiaolai.com/icon.svg`（笑来）在本环境 `ERR_CONNECTION_CLOSED`，与本地改动无关。
 
 ## 局域网（公网/局域网切换）
