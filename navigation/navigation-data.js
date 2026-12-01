@@ -11,29 +11,42 @@ export const NAVIGATION_GROUPS = [
         items: [
             { href: 'https://private-drop.nas.yq59.top:31000', icon: 'icon-gongxiang', text: '消息站' },
             { href: 'https://fnos.net/qqrr0910', icon: 'icon-self-fnos', text: '飞牛' },
-            { href: 'https://e450.nas.yq59.top:31000', icon: 'icon-self-a-daimakaifadiannao', text: 'E450' },
             { href: 'https://web-node.nas.yq59.top:31000', icon: 'icon-self-bijiben', text: 'Note' },
             { href: 'https://bookmarks.nas.yq59.top:31000', icon: 'icon-self-bookmarks', text: '私人书签' },
-            { href: 'https://www.icloud.com.cn/', icon: 'icon-self-iCloudyunpan', text: 'iCloud' },
             // { href: 'https://y.qq.com/', icon: 'icon-self-QQyinle', text: 'QQ音乐' },
             // { href: 'https://to-do.live.com/tasks', icon: 'icon-self-TODO_INFO', text: 'Todo' },
             // { href: 'https://www.siriser.com/siriser/workbench', icon: 'icon-self-AIxunlian', text: '晓天' },
             { href: 'https://docs.qq.com/desktop/', icon: 'icon-self-tengxunwendang', text: '腾讯文档' },
-            { href: 'https://filehelper.weixin.qq.com/', icon: 'icon-self-weixinwenjian', text: '文件传输助手' }
+            { href: 'https://www.bilibili.com/', icon: 'icon-bili', text: 'bilibili' }
         ]
     },
     {
         title: '工作',
         icon: 'icon-self-gongzuo',
         items: [
-            { href: 'https://www.xiaohongshu.com/', icon: 'icon-self-xiaohongshu', text: '小红书' },
             { href: 'https://workstation.nas.yq59.top:31000', icon: 'icon-self-XXGL_HZXXB', text: '笔记台' },
-            { href: 'https://xhs.nas.yq59.top:31000', icon: 'icon-self-xhs', text: 'XHS运营' },
+            { href: 'https://www.xiaohongshu.com/', icon: 'icon-self-xiaohongshu', text: '小红书' },
+            { href: 'https://ark.xiaohongshu.com/app-system/home', icon: 'icon-self-xhs', text: '千帆' },
+            { href: 'https://www.1688.com/', icon: 'icon-gouwuche', text: '1688' },
+            { href: 'https://v2-xhs-od.chengji-inc.com/order/home/index', icon: 'icon-self-xhs', text: '妙手订单' },
+            // { href: 'https://xhs.nas.yq59.top:31000', icon: 'icon-self-xhs', text: 'XHS运营' },
             // { href: 'https://xhs-goods-copy.nas.yq59.top:31000', icon: 'icon-self-RectangleCopy33', text: 'goods-copy' },
             // { href: 'https://xhs-product-selection.nas.yq59.top:31000', icon: 'icon-self-xuanpinzhongxin', text: 'XHS选品' },
             // { href: 'https://code.nas.yq59.top:31000/', icon: 'icon-self-vscode', text: 'Code' },
-            { href: 'https://chamber.nas.yq59.top:31000', icon: 'icon-self-openchamber-logo-light', text: 'Chamber' },
-            { href: 'https://claw.nas.yq59.top:31000', icon: 'icon-self-claw', text: '龙虾' }
+            // { href: 'https://claw.nas.yq59.top:31000', icon: 'icon-self-claw', text: '龙虾' }
+        ]
+    },
+    {
+        title: 'AI大模型',
+        icon: 'icon-self-rengongzhineng',
+        items: [
+            { href: 'https://chatgpt.com/', icon: 'icon-self-chatgpticon', text: '官方ChatGPT' },
+            { href: 'https://gemini.google.com/', icon: 'https://www.gstatic.com/lamda/images/gemini_sparkle_aurora_33f86dc0c0257da337c63.svg', text: 'Gemini' },
+            { href: 'https://grok.com/', icon: 'icon-self-grok', text: 'Grok' },
+            { href: 'https://chat.qwen.ai/', icon: 'icon-self-QWen', text: 'QWen' },
+            { href: 'https://www.qianwen.com/', icon: 'icon-self-qianwen', text: '千问' },
+            { href: 'https://chat.deepseek.com/', icon: 'icon-self-deepseek', text: 'DeepSeek' },
+            { href: 'https://www.doubao.com/chat/', icon: 'icon-self-doubao', text: '豆包' }
         ]
     },
     {
@@ -51,26 +64,15 @@ export const NAVIGATION_GROUPS = [
         ]
     },
     {
-        title: 'AI大模型',
-        icon: 'icon-self-rengongzhineng',
-        items: [
-            { href: 'https://chatgpt.com/', icon: 'icon-self-chatgpticon', text: '官方ChatGPT' },
-            { href: 'https://gemini.google.com/', icon: 'https://www.gstatic.com/lamda/images/gemini_sparkle_aurora_33f86dc0c0257da337c63.svg', text: 'Gemini' },
-            { href: 'https://grok.com/', icon: 'icon-self-grok', text: 'Grok' },
-            { href: 'https://chat.qwen.ai/', icon: 'icon-self-QWen', text: 'QWen' },
-            { href: 'https://www.qianwen.com/', icon: 'icon-self-qianwen', text: '千问' },
-            { href: 'https://chat.deepseek.com/', icon: 'icon-self-deepseek', text: 'DeepSeek' },
-            { href: 'https://www.doubao.com/chat/', icon: 'icon-self-doubao', text: '豆包' }
-        ]
-    },
-    {
         title: '开发',
         icon: 'icon-kongzhitai',
         items: [
+            { href: 'https://chamber.nas.yq59.top:31000', icon: 'icon-self-openchamber-logo-light', text: 'Chamber' },
             { href: 'https://github.com/', icon: 'icon-github', text: 'Github' },
             { href: 'https://hub.docker.com/', icon: 'icon-self-docker', text: 'Docker' },
             { href: 'https://dash.cloudflare.com/', icon: 'icon-cloudflare', text: 'C. flare' },
-            { href: 'https://www.iconfont.cn/', icon: 'icon-iconfont', text: '阿里图标' }
+            { href: 'https://www.iconfont.cn/', icon: 'icon-iconfont', text: '阿里图标' },
+            { href: 'https://e450.nas.yq59.top:31000', icon: 'icon-self-a-daimakaifadiannao', text: 'E450' }
         ]
     },
     {
@@ -114,7 +116,9 @@ export const NAVIGATION_GROUPS = [
             { href: 'https://lucky.nas.yq59.top:31000', icon: 'icon-self-Lucky', text: 'Lucky' },
             { href: 'http://192.168.31.13:31004/', icon: 'icon-self-clash', text: 'Clash' },
             { href: 'https://cups.nas.yq59.top:31000', icon: 'icon-self-dayinji', text: 'CUPS' },
-            { href: 'https://dst.nas.yq59.top:31000', icon: 'icon-self-dst', text: '饥荒' }
+            { href: 'https://dst.nas.yq59.top:31000', icon: 'icon-self-dst', text: '饥荒' },
+            { href: 'https://www.icloud.com.cn/', icon: 'icon-self-iCloudyunpan', text: 'iCloud' },
+            { href: 'https://filehelper.weixin.qq.com/', icon: 'icon-self-weixinwenjian', text: '文件传输助手' }
         ]
     }
 ];
